@@ -49,6 +49,8 @@
 
 -  **[trainme](https://github.com/BraianTroncoso/trainme)** `open source · MIT` — A tiny CLI that preps you for an interview from your *persona* + a job posting: a 1-hour roadmap, likely Q&A and stack tips, no retyping. *Not a prompt you retype. A CLI that preps you in minutes.* *(Python + Rich + pypdf)*
 
+-  **[linkedin-ai-skills](https://github.com/BraianTroncoso/linkedin-ai-skills)** `open source · MIT` — 3 drag-and-drop prompts that turn your CV into a personalized LinkedIn job-search kit for Claude: profile SEO, feed outreach, and Easy Apply form-filling. *Not an app. A skill anyone can read and adapt.* *(Markdown + Claude)*
+
 -  **[GAME-JAM-FAD-CUYO-2022](https://github.com/BraianTroncoso/GAME-JAM-FAD-CUYO-2022)** — A complete game built in under 12 hours at a game jam. Ship or die.
 
 ###  Private — I write about these on [LinkedIn](https://www.linkedin.com/in/braian-troncoso)
